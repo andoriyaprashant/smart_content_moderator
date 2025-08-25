@@ -1,0 +1,38 @@
+# Environment files (secrets)
+.env
+*.env
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases
+*.db
+*.sqlite
+
+# IDE/Editor configs
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Package builds
+build/
+dist/
+*.egg-info/
+.eggs/
